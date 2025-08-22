@@ -1,0 +1,50 @@
+{
+  "report_id": "report_1755871990",
+  "generated_at": "2025-08-22T19:43:10.563678",
+  "time_period": [
+    "2025-08-22T18:43:10.563678",
+    "2025-08-22T19:43:10.563678"
+  ],
+  "kaggle_availability": 1.0,
+  "local_availability": 1.0,
+  "kaggle_avg_score": 0,
+  "local_avg_score": 0,
+  "score_correlation": 0,
+  "average_score_difference": 58.333333333333336,
+  "kaggle_avg_response_time": 107,
+  "local_avg_response_time": 108.0,
+  "model_agreement_rate": 0.4166666666666667,
+  "high_disagreement_cases": [
+    {
+      "entity_id": "AAPL",
+      "score_difference": 59,
+      "timestamp": "2025-08-22T19:43:10.223442",
+      "severity": "high"
+    },
+    {
+      "entity_id": "TSLA",
+      "score_difference": 60,
+      "timestamp": "2025-08-22T19:43:10.331436",
+      "severity": "high"
+    },
+    {
+      "entity_id": "STARTUP_CO",
+      "score_difference": 56,
+      "timestamp": "2025-08-22T19:43:10.438553",
+      "severity": "high"
+    }
+  ],
+  "kaggle_avg_confidence": 0,
+  "local_avg_confidence": 0,
+  "confidence_correlation": 0,
+  "performance_recommendations": [
+    "Model agreement rate (41.67%) is below threshold (80.00%). Review feature engineering and model training.",
+    "Average score difference (58.3) exceeds threshold (15). Consider model recalibration."
+  ],
+  "configuration_suggestions": [
+    "Low model agreement. Enable concurrent prediction for better ensemble decisions."
+  ],
+  "total_predictions": 3,
+  "successful_predictions": 6,
+  "failed_predictions": -3
+}
